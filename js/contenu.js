@@ -36,7 +36,7 @@ const PROJETS = [
     titre: "Ma première page web",
     visuel: "vitrine",
     image: "img/premiere-page.jpg",
-    resume: "Un exercice de cours, le point de départ de ma progression.",
+    resume: "Mon tout premier site, en HTML, CSS et un peu de JavaScript : ma première initiation au développement. Les informations affichées ne sont pas toutes réelles, elles servent à remplir les champs.",
     statut: "",
     technos: ["HTML", "CSS", "JavaScript"],
     etude: {
