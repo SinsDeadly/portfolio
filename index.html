@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Killian Foukamene, chef de projet web et stratégie digitale</title>
+  <meta name="description" content="Portfolio de Killian Foukamene, chef de projet web et stratégie digitale en alternance. Projets HTML, CSS, JavaScript, PHP, SQL, WordPress et React.">
+  <meta property="og:title" content="Killian Foukamene, chef de projet web">
+  <meta property="og:description" content="Je planifie des sites web, et je les code.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f5f7f9">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23222c3a'/><path d='M12 9l-6 7 6 7M20 9l6 7-6 7' fill='none' stroke='white' stroke-width='3'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <a class="nom" href="#">Killian<span> Foukamene</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre">
+      <div class="accroche">
+        <h1 id="titre">Je planifie des sites web, et je les code.</h1>
+        <p class="intro">Chef de projet web et stratégie digitale en alternance, je prépare un bachelor. J’aime autant la gestion de projet que le côté technique du développement.</p>
+        <div class="actions">
+          <a class="bouton clair" href="#projets">Voir mes projets</a>
+          <a class="bouton contour" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <!-- L'éditeur : chaque fichier ouvre le panneau du même nom -->
+      <div class="editeur">
+        <p class="consigne" id="consigne">Ma méthode, fichier par fichier</p>
+        <div class="barres" role="group" aria-labelledby="consigne">
+          <button type="button" data-etape="cadrer">cadrer.md</button>
+          <button type="button" data-etape="concevoir">concevoir.html</button>
+          <button type="button" data-etape="developper">developper.php</button>
+          <button type="button" data-etape="publier">publier.sh</button>
+          <button type="button" data-etape="mesurer">mesurer.sql</button>
+        </div>
+        <div class="panneaux">
+          <div class="panneau" id="cadrer">
+            <pre><code><span><i class="k"># Cahier des charges</i></span><span></span><span><i class="o">-</i> Objectif : à quoi sert le site ?</span><span><i class="o">-</i> Cible : qui va l’utiliser ?</span><span><i class="o">-</i> Contraintes : budget, délai</span><span><i class="o">-</i> Planning : étapes et livrables</span></code></pre>
+            <p>Je clarifie l’objectif, la cible et les contraintes, puis j’en fais un cahier des charges et un planning.</p>
+          </div>
+          <div class="panneau" id="concevoir">
+            <pre><code><span><i class="k">&lt;main&gt;</i></span><span>  <i class="k">&lt;h1&gt;</i>La réponse attendue<i class="k">&lt;/h1&gt;</i></span><span>  <i class="k">&lt;p&gt;</i>L’essentiel, sans détour<i class="k">&lt;/p&gt;</i></span><span>  <i class="k">&lt;a</i> <i class="o">href</i>=<i class="t">"#contact"</i><i class="k">&gt;</i></span><span>    Une action claire</span><span>  <i class="k">&lt;/a&gt;</i></span><span><i class="k">&lt;/main&gt;</i></span></code></pre>
+            <p>J’organise les pages et les parcours autour de ce que le visiteur vient chercher.</p>
+          </div>
+          <div class="panneau" id="developper">
+            <pre><code><span><i class="c">// Récupérer les projets en ligne</i></span><span><i class="o">$requete</i> = <i class="o">$pdo</i>-&gt;<i class="k">prepare</i>(</span><span>  <i class="t">'SELECT titre FROM projets</i></span><span><i class="t">   WHERE statut = ?'</i></span><span>);</span><span><i class="o">$requete</i>-&gt;<i class="k">execute</i>([<i class="t">'en ligne'</i>]);</span><span><i class="o">$projets</i> = <i class="o">$requete</i>-&gt;<i class="k">fetchAll</i>();</span></code></pre>
+            <p>Je construis l’interface en HTML, CSS, JavaScript et Bootstrap, la partie serveur en PHP et SQL, ou le site complet avec WordPress.</p>
+          </div>
+          <div class="panneau" id="publier">
+            <pre><code><span><i class="c"># Enregistrer puis envoyer le code</i></span><span><i class="k">git</i> add .</span><span><i class="k">git</i> commit -m <i class="t">"Ajoute mes projets"</i></span><span><i class="k">git</i> push origin main</span></code></pre>
+            <p>Je versionne le code avec GitHub, je vérifie le site sur mobile et ordinateur, puis je le mets en ligne.</p>
+          </div>
+          <div class="panneau" id="mesurer">
+            <pre><code><span><i class="c">-- Quelles pages sont les plus vues ?</i></span><span><i class="k">SELECT</i> page, <i class="k">COUNT</i>(*) <i class="k">AS</i> vues</span><span><i class="k">FROM</i> visites</span><span><i class="k">GROUP BY</i> page</span><span><i class="k">ORDER BY</i> vues <i class="k">DESC</i>;</span></code></pre>
+            <p>Je compare les résultats à l’objectif de départ et je décide de ce qu’il faut améliorer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <div class="titre-projets">
+        <h2>Projets</h2>
+        <div class="fleches">
+          <button type="button" id="precedent" aria-label="Projets précédents">←</button>
+          <button type="button" id="suivant" aria-label="Projets suivants">→</button>
+        </div>
+      </div>
+      <!-- Les projets viennent de js/contenu.js -->
+      <div id="liste-projets" role="region" aria-label="Liste des projets, à faire défiler" tabindex="0"></div>
+      <noscript><p>Activez JavaScript pour afficher les projets.</p></noscript>
+    </section>
+
+    <section id="competences" class="section">
+      <div>
+        <h2>Compétences</h2>
+        <dl class="tuiles">
+          <div>
+            <dt>Front-end</dt>
+            <dd class="technos">HTML, CSS, JavaScript, Bootstrap, Tailwind CSS</dd>
+            <dd>Intégration de pages adaptées au mobile et interactions en JavaScript.</dd>
+          </div>
+          <div>
+            <dt>Back-end</dt>
+            <dd class="technos">PHP</dd>
+            <dd>Pages dynamiques, formulaires et connexion à une base de données.</dd>
+          </div>
+          <div>
+            <dt>Base de données</dt>
+            <dd class="technos">SQL, PostgreSQL</dd>
+            <dd>Création de tables et requêtes pour lire, ajouter ou modifier des données.</dd>
+          </div>
+          <div>
+            <dt>CMS</dt>
+            <dd class="technos">WordPress</dd>
+            <dd>Installation, thèmes, extensions et gestion du contenu.</dd>
+          </div>
+          <div>
+            <dt>Design</dt>
+            <dd class="technos">Figma, Adobe XD, Photoshop</dd>
+            <dd>Maquettes de pages, prototypes et retouche d’images.</dd>
+          </div>
+          <div>
+            <dt>SEO / SEA</dt>
+            <dd class="technos">Référencement naturel et payant, Google Ads</dd>
+            <dd>Choix des mots-clés, optimisation des pages et annonces sur les moteurs de recherche.</dd>
+          </div>
+          <div>
+            <dt>Gestion de projet</dt>
+            <dd class="technos">Méthode agile, Notion, stratégie digitale</dd>
+            <dd>Cahier des charges, planning et suivi des tâches.</dd>
+          </div>
+          <div>
+            <dt>En cours d’apprentissage</dt>
+            <dd class="technos">React, Docker, GitHub</dd>
+            <dd>Composants d’interface, conteneurs et gestion de versions.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="parcours" class="section">
+      <h2>Parcours</h2>
+      <!-- Pour ajouter une étape : copie un bloc <li> ... </li> -->
+      <ol class="frise">
+        <li>
+          <p class="dates">2022-2024</p>
+          <h3>BTS Négociation et Digitalisation de la Relation Client</h3>
+        </li>
+        <li class="en-cours">
+          <p class="dates">2026-2027</p>
+          <h3>Chef de projet web et stratégie digitale</h3>
+          <p>En alternance chez Mission Ismérie</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Un projet ou un poste à me proposer ?</h2>
+      <div id="liens-contact"></div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>© <span id="annee">2026</span> Killian Foukamene</p>
+    <a href="#">Revenir en haut</a>
+  </footer>
+
+  <script src="js/contenu.js"></script>
+  <script src="js/visuels.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
