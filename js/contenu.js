@@ -18,21 +18,6 @@ const CONTACT = {
    site / code : liens, laisse "" si tu n'en as pas */
 const PROJETS = [
   {
-    titre: "Mon portfolio",
-    visuel: "planning",
-    image: "",
-    resume: "Un site d’une page, pensé pour être facile à mettre à jour.",
-    statut: "En ligne",
-    technos: ["HTML", "CSS", "JavaScript"],
-    etude: {
-      "Objectif": "Présenter mes projets et ma façon de travailler à des recruteurs et à des clients.",
-      "Choix techniques": "Aucun framework : le site reste léger. Les projets sont dans un fichier séparé, donc j’en ajoute un sans toucher à la mise en page.",
-      "Prochaine étape": "Publier mes prochaines études de cas."
-    },
-    site: "",
-    code: "https://github.com/SinsDeadly/portfolio"
-  },
-  {
     titre: "Ma première page web",
     visuel: "vitrine",
     image: "img/premiere-page.jpg",
@@ -46,6 +31,21 @@ const PROJETS = [
     },
     site: "projets/premiere-page/index.html",
     code: ""
+  },
+  {
+    titre: "AzerType",
+    visuel: "vitrine",
+    image: "img/azertype.jpg",
+    resume: "Un jeu pour apprendre à taper plus vite au clavier, réalisé en suivant un cours OpenClassrooms pour m’initier à JavaScript.",
+    statut: "",
+    technos: ["HTML", "CSS", "JavaScript"],
+    etude: {
+      "Contexte": "Un projet de cours, fait pour découvrir JavaScript. L’idée et la base du jeu viennent d’OpenClassrooms.",
+      "Ce que j’ai pratiqué": "Les fonctions, les événements, la mise à jour de la page en direct et la vérification d’un formulaire.",
+      "Prochaine étape": "Ajouter un chronomètre et plus de mots."
+    },
+    site: "projets/azertype/index.html",
+    code: "https://github.com/SinsDeadly/Apprentissage-Javascript-Jeu-"
   },
   {
     titre: "Projet en cours",
