@@ -43,7 +43,7 @@ const PROJETS = [
     titre: "Fim Café",
     visuel: "vitrine",
     image: "img/fim-cafe.jpg",
-    resume: "",
+    resume: "Un entraînement : un site vitrine de deux pages, une page d’accueil et une page « À propos », pour mettre en pratique de nouvelles fonctionnalités apprises en HTML et CSS.",
     statut: "",
     technos: ["HTML", "CSS"],
     etude: {},
