@@ -40,14 +40,14 @@ const PROJETS = [
     code: ""
   },
   {
-    titre: "Projet en cours",
-    visuel: "encours",
-    image: "",
+    titre: "Fim Café",
+    visuel: "vitrine",
+    image: "img/fim-cafe.jpg",
     resume: "",
     statut: "",
-    technos: [],
+    technos: ["HTML", "CSS"],
     etude: {},
-    site: "",
+    site: "projets/fim-cafe/home.html",
     code: ""
   },
   {
